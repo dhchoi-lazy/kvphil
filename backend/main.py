@@ -155,7 +155,7 @@ def stream_text(
     try:
         stream = client.chat.completions.create(
             messages=messages,
-            model="gpt-4o",
+            model="gemini-3-flash-preview",
             stream=True,
         )
     except Exception as e:
@@ -271,7 +271,7 @@ def generate_title_from_user_message(message: str):
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": message},
         ],
-        model="gpt-4o-mini",
+        model="gemini-3-flash-preview",
     )
 
     return title.choices[0].message.content

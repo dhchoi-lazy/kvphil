@@ -10,19 +10,12 @@ export interface Model {
 
 export const models: Array<Model> = [
   {
-    id: "gpt-4o-mini",
-    label: "GPT 4o mini",
-    apiIdentifier: "gpt-4o-mini",
+    id: "gemini-3-flash-preview",
+    label: "Gemini 3 Flash",
+    apiIdentifier: "gemini-3-flash-preview",
 
-    description: "Small model for fast, lightweight tasks",
-  },
-  {
-    id: "gpt-4o",
-    label: "GPT 4o",
-    apiIdentifier: "gpt-4o",
-
-    description: "For complex, multi-step tasks",
+    description: "Fast and efficient model for general tasks",
   },
 ] as const;
 
-export const DEFAULT_MODEL_NAME: string = "gpt-4o-mini";
+export const DEFAULT_MODEL_NAME: string = "gemini-3-flash-preview";
